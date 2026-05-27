@@ -1,6 +1,6 @@
 💫 Hi 👋, I'm Raj kumar Sharma
 
-A passionate Data Analyst
+A passionate Data Analyst | MIS Reporting/Analyst
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rajkumar-sharma-) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajkumarsharma683@gmail.com) 
